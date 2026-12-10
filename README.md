@@ -62,7 +62,7 @@ My approach is focused on learning by doing: writing code, solving problems, und
 
 ## 👨‍💻 Author
 
-**Beyene Bekele**
+**Author: Beyene Bekele**
 
 - GitHub: [@Beyafab](https://github.com/Beyafab)
 
